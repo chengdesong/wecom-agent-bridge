@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local runtime state & secrets (never commit)
+.wecom-agent-bridge/
+credentials.json
+*credential*.json
+*credential*.yaml
+*credential*.yml
+secrets.json
+secrets.yaml
+secrets.yml
+state.json
+logs/
+*.log
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

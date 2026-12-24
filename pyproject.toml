@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wecom-agent-bridge"
+version = "0.1.0"
+description = "Security-first, zero-public-IP bridge connecting WeCom Smart Bots to local AI coding agents (Claude Code, Codex, Gemini CLI, OpenCode, Antigravity, and custom CLIs)."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+    { name = "WeCom Agent Bridge Contributors" }
+]
+keywords = [
+    "wecom",
+    "wechat-work",
+    "ai-agent",
+    "claude-code",
+    "codex",
+    "gemini-cli",
+    "opencode",
+    "websocket",
+    "bridge",
+    "security",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: MacOS",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Communications :: Chat",
+    "Topic :: Software Development :: Build Tools",
+]
+dependencies = [
+    "websockets>=14.0",
+]
+
+[project.scripts]
+wecom-agent-bridge = "wecom_agent_bridge.cli:main"
+wab = "wecom_agent_bridge.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/chengdesong/wecom-agent-bridge"
+Repository = "https://github.com/chengdesong/wecom-agent-bridge"
+Issues = "https://github.com/chengdesong/wecom-agent-bridge/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]

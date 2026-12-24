@@ -1,0 +1,65 @@
+{
+  "ws_url": "wss://openws.work.weixin.qq.com",
+  "default_backend": "claude",
+  "allowed_backends": [],
+  "workspaces": {
+    "default": "~",
+    "sample-app": "~/projects/sample-app"
+  },
+  "default_workspace": "default",
+  "allowed_userids": [],
+  "allow_group_chat": false,
+  "require_mention_in_group": true,
+  "bot_mention_names": [
+    "CodeBot"
+  ],
+  "default_mode": "readonly",
+  "confirmed_mode": "edit",
+  "scope_prompt": "",
+  "heartbeat_interval_sec": 30,
+  "stream_flush_interval_sec": 1.5,
+  "stream_progress_interval_sec": 15,
+  "agent_timeout_sec": 300,
+  "confirm_ttl_sec": 300,
+  "backends": {
+    "claude": {
+      "binary": "",
+      "default_model": "sonnet",
+      "extra_args": [],
+      "env": {},
+      "readonly_args": [],
+      "edit_args": [],
+      "allow_permissions": []
+    },
+    "codex": {
+      "binary": "",
+      "default_model": "",
+      "extra_args": [],
+      "env": {},
+      "readonly_args": [],
+      "edit_args": [],
+      "allow_permissions": []
+    },
+    "custom": {
+      "binary": "",
+      "default_model": "",
+      "extra_args": [],
+      "env": {},
+      "readonly_args": [
+        "--mode",
+        "readonly",
+        "--workspace",
+        "{workspace}",
+        "{prompt}"
+      ],
+      "edit_args": [
+        "--mode",
+        "edit",
+        "--workspace",
+        "{workspace}",
+        "{prompt}"
+      ],
+      "allow_permissions": []
+    }
+  }
+}
